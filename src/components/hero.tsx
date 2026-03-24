@@ -27,13 +27,16 @@ export function Hero() {
         <p className="mt-6 max-w-xl text-lg leading-relaxed text-stone-200/95">
           Reserviere jetzt oder komm vorbei – wir freuen uns auf dich!
         </p>
-        <div className="mt-12 flex flex-wrap gap-4">
-          <ChatOpenButton className="inline-flex items-center justify-center rounded-full bg-gradient-to-r from-orange-500 to-amber-600 px-8 py-3.5 text-base font-semibold text-white shadow-lg shadow-orange-900/30 transition hover:from-orange-400 hover:to-amber-500 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-200">
+        <div className="mt-12 flex flex-col gap-4 sm:flex-row sm:flex-wrap sm:items-center">
+          <ChatOpenButton className="inline-flex w-full items-center justify-center rounded-full bg-gradient-to-r from-orange-500 to-amber-600 px-10 py-4 text-lg font-semibold text-white shadow-lg shadow-orange-900/35 transition hover:from-orange-400 hover:to-amber-500 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-200 sm:w-auto">
+            Jetzt reservieren
+          </ChatOpenButton>
+          <ChatOpenButton className="inline-flex w-full items-center justify-center rounded-full border-2 border-white/50 bg-white/15 px-8 py-3.5 text-base font-semibold text-white backdrop-blur-sm transition hover:bg-white/25 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white/80 sm:w-auto">
             Heute bestellen
           </ChatOpenButton>
           <a
             href="#spezialitaeten"
-            className="inline-flex items-center justify-center rounded-full border border-white/40 bg-white/10 px-8 py-3.5 text-base font-medium text-white backdrop-blur-sm transition hover:bg-white/20"
+            className="inline-flex w-full items-center justify-center rounded-full border border-white/40 bg-white/10 px-8 py-3.5 text-base font-medium text-white backdrop-blur-sm transition hover:bg-white/20 sm:w-auto"
           >
             Unsere Spezialitäten
           </a>
