@@ -15,7 +15,7 @@ const REVIEWS = [
 
 export function Testimonials() {
   return (
-    <section className="border-t border-amber-200/60 bg-[#faf5ed] px-4 py-20 sm:px-6 lg:px-8">
+    <section className="border-t border-amber-200/70 bg-[#faf3e8] px-4 py-24 sm:px-6 lg:px-8">
       <div className="mx-auto max-w-6xl">
         <h2 className="text-center font-serif text-3xl text-stone-900 sm:text-4xl">
           Das sagen unsere Gäste

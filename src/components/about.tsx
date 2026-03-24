@@ -4,7 +4,7 @@ export function About() {
   return (
     <section
       id="ueber-uns"
-      className="border-t border-amber-200/60 bg-[#f5e6d3]/50 px-4 py-20 sm:px-6 lg:px-8"
+      className="border-t border-amber-200/70 bg-[#f7ead9] px-4 py-24 sm:px-6 lg:px-8"
     >
       <div className="mx-auto max-w-3xl text-center">
         <h2 className="font-serif text-3xl text-stone-900 sm:text-4xl">

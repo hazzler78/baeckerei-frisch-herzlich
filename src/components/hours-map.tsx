@@ -8,7 +8,7 @@ export function HoursMap() {
   return (
     <section
       id="oeffnungszeiten"
-      className="border-t border-amber-200/60 bg-[#fdf8f0] px-4 py-20 sm:px-6 lg:px-8"
+      className="border-t border-amber-200/70 bg-[#fff9f0] px-4 py-24 sm:px-6 lg:px-8"
     >
       <div className="mx-auto grid max-w-6xl gap-12 lg:grid-cols-2 lg:items-start">
         <div>

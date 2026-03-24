@@ -1,13 +1,14 @@
 @import "tailwindcss";
 
 @theme inline {
-  --font-sans: var(--font-sans), ui-sans-serif, system-ui, sans-serif;
+  /* --font-sans is set on <html> by next/font (DM Sans); avoid self-reference here */
   --font-serif: var(--font-display), ui-serif, Georgia, serif;
-  --color-cream: #fdf8f0;
+  --color-cream: #faf3e8;
   --color-warm-wood: #5c4033;
   --color-amber-bread: #c2410c;
 }
 
 body {
-  font-family: var(--font-sans);
+  font-family: var(--font-sans), ui-sans-serif, system-ui, sans-serif;
+  background-color: var(--color-cream);
 }

@@ -13,7 +13,7 @@ import {
 import { useChatPanel } from "./chat-provider";
 
 const WELCOME =
-  "Hallo! 👋 Brauchst du frische Brötchen oder ein leckeres Stück Kuchen?";
+  "Hallo! 👋 Brauchst du frische Brötchen oder ein Stück Kuchen?";
 
 const QUICK_REPLIES = [
   "Was habt ihr heute frisch?",
@@ -69,22 +69,24 @@ export function BakeryChat() {
   return (
     <>
       {!open ? (
-      <button
-        type="button"
-        onClick={() => setOpen(true)}
-        className="fixed bottom-5 right-5 z-40 flex flex-col items-center gap-1 rounded-2xl bg-gradient-to-br from-amber-600 to-orange-700 px-5 py-3 text-sm font-semibold text-white shadow-lg shadow-amber-900/25 transition hover:from-amber-500 hover:to-orange-600 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-amber-800 md:bottom-8 md:right-8"
-        aria-haspopup="dialog"
-        aria-expanded={open}
-        aria-controls="baeckerei-chat-dialog"
-      >
-        <span className="text-lg leading-none">🥐</span>
-        <span>Chat</span>
-      </button>
+        <button
+          type="button"
+          onClick={() => setOpen(true)}
+          className="fixed bottom-5 right-5 z-[9999] flex min-w-[5.5rem] flex-col items-center gap-1 rounded-2xl border-2 border-white/30 bg-gradient-to-br from-orange-500 to-amber-700 px-5 py-3.5 text-sm font-semibold text-white shadow-[0_8px_30px_rgba(194,65,12,0.45)] transition hover:from-orange-400 hover:to-amber-600 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-300 md:bottom-8 md:right-8"
+          aria-haspopup="dialog"
+          aria-expanded={open}
+          aria-controls="baeckerei-chat-dialog"
+        >
+          <span className="text-xl leading-none" aria-hidden>
+            🥐
+          </span>
+          <span>Chat</span>
+        </button>
       ) : null}
 
       {open ? (
         <div
-          className="fixed inset-0 z-50 flex items-end justify-center bg-black/40 p-4 sm:items-center"
+          className="fixed inset-0 z-[9998] flex items-end justify-center bg-black/45 p-4 sm:items-center"
           role="presentation"
           onClick={() => setOpen(false)}
         >
@@ -93,7 +95,7 @@ export function BakeryChat() {
             role="dialog"
             aria-modal="true"
             aria-labelledby="chat-title"
-            className="flex max-h-[min(92vh,640px)] w-full max-w-md flex-col overflow-hidden rounded-2xl border border-amber-200/80 bg-[#fdf8f0] shadow-2xl"
+            className="flex max-h-[min(92vh,640px)] w-full max-w-md flex-col overflow-hidden rounded-2xl border border-amber-200/90 bg-[#fdf8f0] shadow-2xl"
             onClick={(e) => e.stopPropagation()}
           >
             <header className="flex items-center justify-between gap-3 border-b border-amber-200/80 bg-[#f5e6d3] px-4 py-3">
@@ -138,7 +140,7 @@ export function BakeryChat() {
                   <div
                     className={`max-w-[85%] rounded-2xl px-3 py-2 text-sm leading-relaxed ${
                       m.role === "user"
-                        ? "rounded-br-sm bg-amber-700 text-white"
+                        ? "rounded-br-sm bg-gradient-to-br from-orange-600 to-amber-700 text-white"
                         : "rounded-bl-sm border border-amber-100 bg-white text-stone-800 shadow-sm"
                     }`}
                   >
@@ -157,8 +159,10 @@ export function BakeryChat() {
               ))}
             </div>
 
-            <div className="border-t border-amber-200/80 bg-[#faf5ed] px-3 py-2">
-              <p className="mb-2 text-xs text-stone-500">Schnellantworten</p>
+            <div className="border-t border-amber-200/80 bg-[#faf5ed] px-3 py-3">
+              <p className="mb-2 text-xs font-medium text-stone-500">
+                Schnellantworten
+              </p>
               <div className="flex flex-wrap gap-2">
                 {QUICK_REPLIES.map((label) => (
                   <button
@@ -166,7 +170,7 @@ export function BakeryChat() {
                     type="button"
                     disabled={busy}
                     onClick={() => sendQuick(label)}
-                    className="rounded-full border border-amber-300/80 bg-white px-3 py-1 text-xs text-stone-700 transition hover:border-amber-500 hover:bg-amber-50 disabled:opacity-50"
+                    className="rounded-full border border-amber-400/80 bg-white px-3 py-1.5 text-xs font-medium text-stone-700 transition hover:border-orange-400 hover:bg-orange-50 disabled:opacity-50"
                   >
                     {label}
                   </button>
@@ -180,13 +184,13 @@ export function BakeryChat() {
                   value={input}
                   onChange={(e) => setInput(e.target.value)}
                   placeholder="Schreib uns etwas…"
-                  className="min-w-0 flex-1 rounded-xl border border-amber-200 bg-white px-3 py-2 text-sm text-stone-800 placeholder:text-stone-400 focus:border-amber-500 focus:outline-none focus:ring-2 focus:ring-amber-400/40"
+                  className="min-w-0 flex-1 rounded-xl border border-amber-200 bg-white px-3 py-2.5 text-sm text-stone-800 placeholder:text-stone-400 focus:border-orange-400 focus:outline-none focus:ring-2 focus:ring-orange-400/35"
                   disabled={busy}
                 />
                 <button
                   type="submit"
                   disabled={busy || !input.trim()}
-                  className="rounded-xl bg-amber-700 px-4 py-2 text-sm font-medium text-white transition hover:bg-amber-800 disabled:opacity-50"
+                  className="rounded-xl bg-gradient-to-r from-orange-600 to-amber-700 px-4 py-2.5 text-sm font-semibold text-white transition hover:from-orange-500 hover:to-amber-600 disabled:opacity-50"
                 >
                   Senden
                 </button>
@@ -199,7 +203,7 @@ export function BakeryChat() {
   );
 }
 
-/** Primärer CTA: öffnet den Chat (kein doppelter Floating-Button im Hero) */
+/** Primary CTA: opens the chat */
 export function ChatOpenButton({
   children,
   className,
