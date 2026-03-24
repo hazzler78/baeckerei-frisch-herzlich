@@ -1,4 +1,5 @@
 import { About } from "@/components/about";
+import { ConsultantSection } from "@/components/consultant-section";
 import { Hero } from "@/components/hero";
 import { HoursMap } from "@/components/hours-map";
 import { SiteFooter } from "@/components/site-footer";
@@ -10,12 +11,13 @@ export default function Home() {
   return (
     <>
       <SiteHeader />
-      <main>
+      <main className="flex flex-col">
         <Hero />
         <Specials />
         <HoursMap />
         <About />
         <Testimonials />
+        <ConsultantSection />
       </main>
       <SiteFooter />
     </>

@@ -1,14 +1,26 @@
 @import "tailwindcss";
 
 @theme inline {
-  /* --font-sans is set on <html> by next/font (DM Sans); avoid self-reference here */
   --font-serif: var(--font-display), ui-serif, Georgia, serif;
   --color-cream: #faf3e8;
-  --color-warm-wood: #5c4033;
-  --color-amber-bread: #c2410c;
+  --color-parchment: #fffbf5;
+  --color-warm-white: #fefdfb;
+  --color-wood-950: #2c1f18;
+  --color-wood-900: #3d2c20;
+  --color-wood-800: #4a3628;
+  --color-wood-100: #ede4d8;
+  --color-accent: #c2410c;
+  --color-accent-soft: #ea580c;
 }
 
 body {
   font-family: var(--font-sans), ui-sans-serif, system-ui, sans-serif;
-  background-color: var(--color-cream);
+  background-color: var(--color-parchment);
+  background-image: linear-gradient(
+    180deg,
+    #fffbf5 0%,
+    #faf3e8 45%,
+    #f3e9dc 100%
+  );
+  background-attachment: fixed;
 }

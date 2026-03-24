@@ -15,3 +15,11 @@ export const OPENING_HOURS_LINES = [
   { days: "Samstag", hours: "6:00 – 14:00" },
   { days: "Sonntag", hours: "geschlossen" },
 ];
+
+/** Kontakt für das Beratungsangebot (Website & KI) — im echten Einsatz anpassen */
+export const CONSULTANT = {
+  name: "Mikael Söderberg",
+  title: "Web & KI Experte Hannover",
+  email: "mikael.s@me.com",
+  phone: "+49 163 619 7885",
+} as const;

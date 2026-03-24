@@ -15,24 +15,26 @@ const REVIEWS = [
 
 export function Testimonials() {
   return (
-    <section className="border-t border-amber-200/70 bg-[#faf3e8] px-4 py-24 sm:px-6 lg:px-8">
+    <section className="border-t border-amber-200/60 bg-[#fffbf5] px-4 py-24 sm:px-6 md:py-28 lg:px-8">
       <div className="mx-auto max-w-6xl">
-        <h2 className="text-center font-serif text-3xl text-stone-900 sm:text-4xl">
+        <h2 className="text-center font-serif text-3xl tracking-tight text-[#3d2c20] md:text-4xl">
           Das sagen unsere Gäste
         </h2>
-        <p className="mx-auto mt-3 max-w-xl text-center text-stone-600">
+        <p className="mx-auto mt-5 max-w-xl text-center text-lg text-stone-600">
           Echte Stimmen aus der Nachbarschaft (Beispiele).
         </p>
-        <ul className="mt-12 grid gap-6 sm:grid-cols-3">
+        <ul className="mt-16 grid gap-8 sm:grid-cols-3">
           {REVIEWS.map((r) => (
             <li
               key={r.name}
-              className="rounded-2xl border border-amber-200/80 bg-white p-6 shadow-sm"
+              className="rounded-2xl border border-amber-200/50 bg-white p-8 shadow-[0_8px_28px_-10px_rgba(61,44,32,0.12)]"
             >
               <p className="text-sm leading-relaxed text-stone-700">
                 „{r.text}“
               </p>
-              <p className="mt-4 text-sm font-medium text-amber-900">{r.name}</p>
+              <p className="mt-6 text-sm font-semibold text-orange-900/90">
+                {r.name}
+              </p>
             </li>
           ))}
         </ul>

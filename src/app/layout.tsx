@@ -28,7 +28,7 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="de" className={`${display.variable} ${sans.variable} h-full`}>
-      <body className="min-h-full bg-[#faf3e8] font-sans text-stone-800 antialiased">
+      <body className="min-h-full font-sans text-stone-800 antialiased">
         <ChatPanelProvider>
           <div className="flex min-h-full flex-col">{children}</div>
           <BakeryChat />
