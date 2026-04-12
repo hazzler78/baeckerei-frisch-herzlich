@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { Analytics } from "@vercel/analytics/next";
 import { DM_Sans, Fraunces } from "next/font/google";
 import "./globals.css";
 import { BakeryChat } from "@/components/bakery-chat";
@@ -33,6 +34,7 @@ export default function RootLayout({
           <div className="flex min-h-full flex-col">{children}</div>
           <BakeryChat />
         </ChatPanelProvider>
+        <Analytics />
       </body>
     </html>
   );
